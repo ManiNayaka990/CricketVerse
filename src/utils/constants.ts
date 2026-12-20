@@ -1,0 +1,10 @@
+import type { Option } from '../types';
+const o = (arr: string[]): Option[] => arr.map((v) => ({ value: v, label: v }));
+export const ROLES = o(['Batter', 'Bowler', 'All-rounder', 'Wicketkeeper']);
+export const BATTING_STYLES = o(['Right-hand bat', 'Left-hand bat']);
+export const BOWLING_STYLES = o(['Right-arm fast', 'Right-arm fast-medium', 'Right-arm medium', 'Right-arm offbreak', 'Right-arm legbreak', 'Left-arm fast', 'Left-arm medium', 'Left-arm orthodox', 'Left-arm wrist spin']);
+export const TEAM_TYPES = o(['International', 'Domestic', 'Franchise']);
+export const MATCH_STATUSES = o(['Scheduled', 'Live', 'Completed', 'Abandoned', 'Postponed']);
+export const SEASON_STATUSES = o(['Scheduled', 'Ongoing', 'Completed', 'Cancelled']);
+export const CAMPAIGN_STATUSES = o(['Active', 'Scheduled', 'Closed', 'Cancelled']);
+export const RESULT_TYPES = o(['Win', 'Tie', 'Draw', 'No Result']);

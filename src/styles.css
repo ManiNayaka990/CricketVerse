@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-navy-950 text-slate-200 antialiased; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { @apply rounded bg-navy-600; }
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-navy-700 bg-navy-900 p-4 shadow-sm; }
+  .input { @apply w-full rounded-lg border border-navy-600 bg-navy-800 px-3 py-2 text-sm text-slate-100 placeholder-slate-500 outline-none transition focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 disabled:opacity-60; }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wide text-slate-400; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-emerald-600 text-white hover:bg-emerald-500; }
+  .btn-secondary { @apply btn border border-navy-600 bg-navy-800 text-slate-200 hover:bg-navy-700; }
+  .btn-danger { @apply btn bg-red-600/90 text-white hover:bg-red-500; }
+  .btn-ghost { @apply btn text-slate-300 hover:bg-navy-800; }
+  .table-wrap { @apply overflow-x-auto rounded-xl border border-navy-700; }
+  .tbl { @apply w-full min-w-[640px] text-left text-sm; }
+  .tbl th { @apply whitespace-nowrap bg-navy-800 px-3 py-2 text-xs font-semibold uppercase tracking-wide text-slate-400; }
+  .tbl td { @apply border-t border-navy-700 px-3 py-2 align-middle; }
+  .tbl tbody tr:hover { @apply bg-navy-800/60; }
+}
